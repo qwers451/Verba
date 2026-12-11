@@ -100,6 +100,8 @@ docs/       документация по RAG, модулю собеседова
 Нужен Docker с Docker Compose.
 
 ```bash
+git clone https://github.com/qwers451/Verba.git
+cd Verba
 cp .env.example .env
 docker compose up -d --build
 ```
@@ -134,7 +136,7 @@ PYTHONPATH=. .venv/bin/pytest -q
 # оценка качества RAG на контрольном наборе
 PYTHONPATH=. .venv/bin/python scripts/evaluate_rag.py
 
-# frontend (из корня репозитория)
+# frontend (после команд backend)
 cd ../frontend
 npm ci
 npm run lint
